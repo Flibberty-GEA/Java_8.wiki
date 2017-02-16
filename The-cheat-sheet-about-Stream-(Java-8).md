@@ -1,3 +1,5 @@
+The Java API designers are updating the API with a new abstraction called Stream that lets you process data in a declarative way. 
+
 ## Hierarchy
 
 ![java_util_stream](https://lh3.googleusercontent.com/-V4sp3zNtVJU/VqWNTQCqjII/AAAAAAAAAvA/Rdfq6fmwsGI/java_util_stream_thumb%25255B2%25255D.png?imgmax=800)
