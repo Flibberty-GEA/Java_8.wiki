@@ -8,7 +8,15 @@ Welcome to the Java_8 wiki!
 текста будет минимум в основном код
 дополнительно можно еще что-то докинуть по коллекторам
 
+* [Полное руководство по Java 8 Stream](http://javadevblog.com/polnoe-rukovodstvo-po-java-8-stream.html)
 * [Видео: 3.6 Java 8, лямбды и Stream Api](https://habrahabr.ru/company/luxoft/blog/272025/)
 * [Шпаргалка Java программиста 4. Java Stream API](https://habrahabr.ru/company/luxoft/blog/270383/)
 * [Список полезных ссылок для Java программиста](https://github.com/Vedenin/useful-java-links/tree/master/link-rus) или на [Хабре](https://habrahabr.ru/company/luxoft/blog/280784/)
+* [Немного о Stream API(Java 8)](https://habrahabr.ru/post/302628/)
 * [Java 8 stream API](https://easyjava.ru/java/language/java-8-stream-api/)
+
+Oracle
+* [Interface Stream<T>](http://docs.oracle.com/javase/8/docs/api/java/util/stream/Stream.html)
+* [Package java.util.stream](https://docs.oracle.com/javase/8/docs/api/java/util/stream/package-summary.html#package.description)
+* [Processing Data with Java SE 8 Streams, Part 1](http://www.oracle.com/technetwork/articles/java/ma14-java-se-8-streams-2177646.html)
+* [Part 2: Processing Data with Java SE 8 Streams](http://www.oracle.com/technetwork/articles/java/architect-streams-pt2-2227132.html)
