@@ -16,7 +16,9 @@ Welcome to the Java_8 wiki!
 * [Java 8 stream API](https://easyjava.ru/java/language/java-8-stream-api/)
 * [Новое в Java 8](https://habrahabr.ru/post/216431/)
 
+англ
 * [Break down package java.util.stream](http://shengwangi.blogspot.com/2016/01/break-down-package-java-util-stream.html)
+* [Java 8 - Streams](https://www.tutorialspoint.com/java8/java8_streams.htm)
 
 Oracle
 * [Interface Stream<T>](http://docs.oracle.com/javase/8/docs/api/java/util/stream/Stream.html)
