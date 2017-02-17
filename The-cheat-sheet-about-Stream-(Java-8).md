@@ -32,3 +32,7 @@ For number streams, in most cases, we don't need to use collect() at all, JDK pr
 The main purpose of class Collectors is to create Collector instance as input argument of stream's collect() method just like previous example. 
 
 JDK provides class Collectors to make create Collector instance easily, so usually you don't play with Collector interface directly. But to better understand the stream process, you need at least know what a collector really does. 
+
+
+
+You might say, “Wait a minute; I can already do that with other stream methods, such as reduce(), max(), and min(), so why are you showing me this?” You will see later that we can combine collectors to build more-complex queries (for example, grouping plus averaging), so it is handy to know about these built-in collectors as well. 
