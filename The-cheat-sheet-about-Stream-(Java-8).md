@@ -1,4 +1,10 @@
+In a nutshell - в двух словах, вкратце, кратко
+
+ (Note: In all future examples, we assume that the factory methods of the Collectors class are statically imported using import static java.util.stream.Collectors.*.)
+
 This new way of writing code is very different from how you would process collections before Java SE 8. However, it has many benefits. First, the Streams API makes use of several techniques such as laziness and short-circuiting to optimize your data processing queries. Second, streams can be parallelized automatically to leverage multicore architectures. 
+
+In the first part of this series, you saw that streams let you process collections with database-like operations.
 
 The Java API designers are updating the API with a new abstraction called Stream that lets you process data in a declarative way. 
 
