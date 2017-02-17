@@ -13,6 +13,7 @@ Welcome to the Java_8 wiki!
 англ
 * [Break down package java.util.stream](http://shengwangi.blogspot.com/2016/01/break-down-package-java-util-stream.html)
 * [Java 8 - Streams](https://www.tutorialspoint.com/java8/java8_streams.htm)
+* [Java 8 Friday: 10 Subtle Mistakes When Using the Streams API](https://blog.jooq.org/2014/06/13/java-8-friday-10-subtle-mistakes-when-using-the-streams-api/)
 
 Oracle
 * [Interface Stream<T>](http://docs.oracle.com/javase/8/docs/api/java/util/stream/Stream.html)
