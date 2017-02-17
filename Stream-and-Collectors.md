@@ -20,3 +20,4 @@ Oracle
 * [Package java.util.stream](https://docs.oracle.com/javase/8/docs/api/java/util/stream/package-summary.html#package.description)
 * [Processing Data with Java SE 8 Streams, Part 1](http://www.oracle.com/technetwork/articles/java/ma14-java-se-8-streams-2177646.html)
 * [Part 2: Processing Data with Java SE 8 Streams](http://www.oracle.com/technetwork/articles/java/architect-streams-pt2-2227132.html)
+* [Class Collectors](https://docs.oracle.com/javase/8/docs/api/java/util/stream/Collectors.html)
